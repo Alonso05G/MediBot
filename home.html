@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MediBot</title>
+
+<link rel="stylesheet" href="css/home.css?v=5">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        <img src="img/logo.png" class="logo-img">
+        <div class="logo-text">
+            <h2>MediBot</h2>
+            <p>Tu asistente de salud inteligente</p>
+        </div>
+    </div>
+
+    <nav>
+        <a href="home.html" class="active">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <button class="login-btn">Iniciar Sesión</button>
+
+</header>
+
+
+<div class="auth-modal" id="authModal">
+
+    <div class="auth-box">
+
+        <span class="close">&times;</span>
+
+        <div class="auth-forms">
+
+            <form id="loginForm" class="form login active">
+                <h2>Iniciar Sesión</h2>
+
+                <input type="email" name="correo" placeholder="Correo" required>
+                <div class="password-container">
+                   <input type="password" name="password" placeholder="Contraseña" class="pass-input" required>
+                   <span class="eye-icon toggle-pass">👁️</span>
+                </div>
+
+                <button type="submit" class="primary">Ingresar</button>
+
+                <p class="msg"></p>
+
+                <p>¿No tienes cuenta? <span class="to-register">Crear cuenta</span></p>
+            </form>
+
+            <form id="registerForm" class="form register">
+                <h2>Registro</h2>
+
+                <input type="text" name="nombre" placeholder="Nombre" required>
+                <input type="email" name="correo" placeholder="Correo" required>
+                <div class="password-container">
+                  <input type="password" name="password" placeholder="Contraseña" class="pass-input" required>
+                  <span class="eye-icon toggle-pass">👁️</span>
+                </div>
+
+                <button type="submit" class="primary">Registrarme</button>
+
+                <p class="msg"></p>
+
+                <p>¿Ya tienes cuenta? <span class="to-login">Iniciar sesión</span></p>
+            </form>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<div class="loader" id="loader">
+    <div class="spinner"></div>
+    <p>Verificando credenciales...</p>
+</div>
+
+
+<section id="inicio" class="hero">
+
+    <div class="left">
+        <span class="tag">🧠 IA + SALUD</span>
+
+        <h1>Tu salud,<br><span>nuestra prioridad</span></h1>
+
+        <p>Asistente médico inteligente disponible 24/7.</p>
+
+        <div class="buttons">
+            <button class="primary open-login">🤖 Hablar con MediBot</button>
+            <button class="secondary">📘 Conocer más</button>
+        </div>
+
+        <div class="cards">
+            <div class="mini-card">✔ Información confiable</div>
+            <div class="mini-card">⏰ Respuestas 24/7</div>
+            <div class="mini-card">❤️ Cuidado personalizado</div>
+        </div>
+
+    </div>
+
+    <div class="right">
+
+        <div class="circle">
+          <div class="circle-big"></div>
+          <div class="circle-glow"></div>
+          <img src="img/robot.png" class="robot">
+          <div class="bubble">Hola 👋</div>
+        </div>
+
+    </div>
+
+    <div class="particles">
+      <span style="left:10%; animation-duration:10s;">🧬</span>
+      <span style="left:25%; animation-duration:14s;">🩺</span>
+      <span style="left:40%; animation-duration:12s;">💊</span>
+      <span style="left:60%; animation-duration:16s;">🧪</span>
+      <span style="left:75%; animation-duration:11s;">🧬</span>
+      <span style="left:90%; animation-duration:15s;">💊</span>
+    </div>
+
+</section>
+
+
+<section id="servicios" class="section fade">
+    <h2>Servicios Médicos</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>🩺 Consulta General</h3>
+            <p>Atención médica primaria con diagnóstico inicial.</p>
+        </div>
+
+        <div class="card">
+            <h3>💊 Farmacia</h3>
+            <p>Medicamentos certificados y asesoría farmacéutica.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧪 Laboratorio</h3>
+            <p>Análisis clínicos rápidos y confiables.</p>
+        </div>
+
+        <div class="card">
+            <h3>🚑 Emergencias</h3>
+            <p>Atención inmediata 24/7.</p>
+        </div>
+
+        <div class="card">
+            <h3>🧠 Psicología</h3>
+            <p>Apoyo emocional y salud mental.</p>
+        </div>
+
+        <div class="card">
+            <h3>🦷 Odontología</h3>
+            <p>Cuidado dental integral.</p>
+        </div>
+    </div>
+</section>
+
+
+<section id="nosotros" class="section alt fade">
+    <h2>Sobre MediBot</h2>
+
+    <p>
+        MediBot integra inteligencia artificial con servicios hospitalarios
+        para brindar atención médica moderna, rápida y accesible.
+    </p>
+
+    <div class="info">
+
+        <div class="card">
+            <h3>Misión</h3>
+            <p>Brindar atención médica digital segura y eficiente.</p>
+        </div>
+
+        <div class="card">
+            <h3>Visión</h3>
+            <p>Ser líderes en innovación en salud digital.</p>
+        </div>
+
+        <div class="card">
+            <h3>Valores</h3>
+            <p>Compromiso, ética, innovación y empatía.</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="contacto" class="section fade">
+
+    <h2 class="titulo-contacto">Contacto</h2>
+
+    <div class="contact-container">
+
+        <div class="map">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d4550.2253246117625!2d-76.13031378451262!3d-13.42488439609547!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x911016879cc3e39f%3A0x36c62face88585da!2sESSALUD%20Chincha%20%22Hospital%20Ren%C3%A9%20Toche%20Groppo%22!5e0!3m2!1ses-419!2spe!4v1776907899690!5m2!1ses-419!2spe"
+                width="100%" 
+                height="350" 
+                style="border:0;" 
+                loading="lazy">
+            </iframe>
+        </div>
+
+        <div class="formulario">
+            <h3>Contáctanos</h3>
+
+            <form id="contactForm">
+
+              <input type="text" name="nombre" placeholder="Tu nombre" required>
+
+              <input type="email" name="correo" placeholder="Tu correo" required>
+
+              <input type="text" name="celular" maxlength="9" placeholder="Celular" required>
+
+              <textarea name="mensaje" placeholder="Escribe tu mensaje..." required></textarea>
+
+              <button type="submit" class="primary">Enviar</button>
+
+              <p id="contactMsg"></p>
+
+            </form>
+        </div>
+
+    </div>
+    
+    <div class="contact-bottom">
+
+        <div class="logos">
+            <img src="img/hospital.png" alt="Hospital">
+            <img src="img/logo.png" alt="MediBot">
+        </div>
+
+        <div class="info-contacto">
+            <p>📞 Emergencias: 056 581060</p>
+            <p>📧 contacto@medibot.com</p>
+            <p>📍 Perú</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="js/home.js"></script>
+</body>
+</html>
